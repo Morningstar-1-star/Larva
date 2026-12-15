@@ -1,98 +1,98 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T07:33:06+00:00",
+  "generatedAt": "2026-12-15T09:51:57+00:00",
   "scope": "HTTP host reachability only; not parser validation",
   "summary": {
-    "reachable": 7,
-    "blocked": 1
+    "reachable": 6,
+    "blocked": 2
   },
   "results": [
     {
       "id": "getcomics_archive",
       "name": "GetComics",
       "siteUrl": "https://getcomics.org/page/2/",
-      "checkedAt": "2026-12-14T07:33:05+00:00",
+      "checkedAt": "2026-12-15T09:51:56+00:00",
       "result": "reachable",
       "httpStatus": 200,
       "finalUrl": "https://getcomics.org/page/2/",
-      "elapsedMs": 245,
+      "elapsedMs": 262,
       "note": null
     },
     {
       "id": "mangadex",
       "name": "MangaDex",
       "siteUrl": "https://mangadex.org/",
-      "checkedAt": "2026-12-14T07:33:05+00:00",
+      "checkedAt": "2026-12-15T09:51:56+00:00",
       "result": "reachable",
       "httpStatus": 206,
       "finalUrl": "https://mangadex.org/",
-      "elapsedMs": 209,
+      "elapsedMs": 269,
       "note": null
     },
     {
       "id": "mangafire_en",
       "name": "MangaFire (English)",
       "siteUrl": "https://mangafire.to/",
-      "checkedAt": "2026-12-14T07:33:05+00:00",
-      "result": "reachable",
-      "httpStatus": 200,
+      "checkedAt": "2026-12-15T09:51:56+00:00",
+      "result": "blocked",
+      "httpStatus": 403,
       "finalUrl": "https://mangafire.to/",
-      "elapsedMs": 312,
-      "note": null
+      "elapsedMs": 135,
+      "note": "HTTP response received; a block/error response does not prove the site is dead."
     },
     {
       "id": "mangapill",
       "name": "MangaPill",
       "siteUrl": "https://mangapill.com/",
-      "checkedAt": "2026-12-14T07:33:05+00:00",
+      "checkedAt": "2026-12-15T09:51:56+00:00",
       "result": "reachable",
       "httpStatus": 200,
       "finalUrl": "https://mangapill.com/",
-      "elapsedMs": 526,
+      "elapsedMs": 512,
       "note": null
     },
     {
       "id": "mangaplus_en",
       "name": "MANGA Plus (English)",
       "siteUrl": "https://mangaplus.shueisha.co.jp/",
-      "checkedAt": "2026-12-14T07:33:05+00:00",
+      "checkedAt": "2026-12-15T09:51:56+00:00",
       "result": "reachable",
       "httpStatus": 206,
       "finalUrl": "https://mangaplus.shueisha.co.jp/",
-      "elapsedMs": 337,
+      "elapsedMs": 809,
       "note": null
     },
     {
       "id": "readcomicsonline_ru",
       "name": "ReadComicsOnline.ru",
       "siteUrl": "https://readcomicsonline.ru/",
-      "checkedAt": "2026-12-14T07:33:05+00:00",
+      "checkedAt": "2026-12-15T09:51:56+00:00",
       "result": "blocked",
       "httpStatus": 403,
       "finalUrl": "https://readcomicsonline.ru/",
-      "elapsedMs": 226,
+      "elapsedMs": 217,
       "note": "HTTP response received; a block/error response does not prove the site is dead."
     },
     {
       "id": "webtoons_en",
       "name": "WEBTOON (English)",
       "siteUrl": "https://www.webtoons.com/en/",
-      "checkedAt": "2026-12-14T07:33:06+00:00",
+      "checkedAt": "2026-12-15T09:51:57+00:00",
       "result": "reachable",
       "httpStatus": 206,
       "finalUrl": "https://www.webtoons.com/en/",
-      "elapsedMs": 832,
+      "elapsedMs": 725,
       "note": null
     },
     {
       "id": "weebcentral",
       "name": "Weeb Central",
       "siteUrl": "https://weebcentral.com/",
-      "checkedAt": "2026-12-14T07:33:05+00:00",
+      "checkedAt": "2026-12-15T09:51:56+00:00",
       "result": "reachable",
       "httpStatus": 200,
       "finalUrl": "https://weebcentral.com/",
-      "elapsedMs": 399,
+      "elapsedMs": 333,
       "note": null
     }
   ]
